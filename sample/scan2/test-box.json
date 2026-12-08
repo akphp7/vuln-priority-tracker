@@ -1,0 +1,19 @@
+{
+  "SchemaVersion": 2,
+  "ArtifactName": "test-box",
+  "Results": [
+    {
+      "Target": "test-box",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2099-0004",
+          "PkgName": "demo-log",
+          "InstalledVersion": "0.9",
+          "FixedVersion": "1.0",
+          "Severity": "LOW",
+          "Title": "Fictional information leak"
+        }
+      ]
+    }
+  ]
+}

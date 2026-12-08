@@ -1,0 +1,9 @@
+asset,cve,package,installed,fixed_version,severity,title,in_kev,epss,priority,reason,owner,first_seen,due_date,fixed_on,reopened,accepted,overdue
+worker,CVE-2023-4911,libc6,2.36-9,2.36-9+deb12u3,HIGH,glibc Looney Tunables,1,0.6,P1,Known exploited (CISA KEV),Data Team,2026-10-01,2026-10-16,,0,0,1
+billing,CVE-2099-0001,demo-http,1.0,1.1,HIGH,Fictional request smuggling,0,0.22,P2,High EPSS or critical severity,Finance IT,2026-10-01,2026-10-31,,0,0,1
+web-api,CVE-2099-0001,demo-http,1.0,1.1,HIGH,Fictional request smuggling,0,0.22,P2,High EPSS or critical severity,App Team,2026-10-01,2026-10-31,,0,0,1
+worker,CVE-2099-0002,demo-xml,2.0,,CRITICAL,"Fictional parser flaw, no fix",0,0.03,P2,High EPSS or critical severity,Data Team,2026-10-01,2026-10-31,,0,0,1
+billing,CVE-2099-0003,demo-zip,3.1,3.2,MEDIUM,Fictional path traversal,0,0.02,P3,Moderate risk,Finance IT,2026-10-01,2026-12-30,,0,0,0
+web-api,CVE-2099-0003,demo-zip,3.1,3.2,MEDIUM,Fictional path traversal,0,0.02,P3,Moderate risk,App Team,2026-10-01,2026-12-30,,0,0,0
+test-box,CVE-2099-0004,demo-log,0.9,1.0,LOW,Fictional information leak,0,0.001,P4,Low risk,Unassigned,2026-11-15,2027-05-14,,0,0,0
+worker,CVE-2099-0004,demo-log,0.9,1.0,LOW,Fictional information leak,0,0.001,P4,Low risk,Data Team,2026-10-01,2027-03-30,,0,0,0

@@ -1,0 +1,4 @@
+name,owner,exposed
+web-api,App Team,yes
+worker,Data Team,no
+billing,Finance IT,no

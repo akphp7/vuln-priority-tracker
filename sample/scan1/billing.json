@@ -1,0 +1,27 @@
+{
+  "SchemaVersion": 2,
+  "ArtifactName": "billing",
+  "Results": [
+    {
+      "Target": "billing",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2099-0003",
+          "PkgName": "demo-zip",
+          "InstalledVersion": "3.1",
+          "FixedVersion": "3.2",
+          "Severity": "MEDIUM",
+          "Title": "Fictional path traversal"
+        },
+        {
+          "VulnerabilityID": "CVE-2099-0001",
+          "PkgName": "demo-http",
+          "InstalledVersion": "1.0",
+          "FixedVersion": "1.1",
+          "Severity": "HIGH",
+          "Title": "Fictional request smuggling"
+        }
+      ]
+    }
+  ]
+}

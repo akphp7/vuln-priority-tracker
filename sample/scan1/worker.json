@@ -1,0 +1,35 @@
+{
+  "SchemaVersion": 2,
+  "ArtifactName": "worker",
+  "Results": [
+    {
+      "Target": "worker",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2023-4911",
+          "PkgName": "libc6",
+          "InstalledVersion": "2.36-9",
+          "FixedVersion": "2.36-9+deb12u3",
+          "Severity": "HIGH",
+          "Title": "glibc Looney Tunables"
+        },
+        {
+          "VulnerabilityID": "CVE-2099-0002",
+          "PkgName": "demo-xml",
+          "InstalledVersion": "2.0",
+          "FixedVersion": "",
+          "Severity": "CRITICAL",
+          "Title": "Fictional parser flaw, no fix"
+        },
+        {
+          "VulnerabilityID": "CVE-2099-0004",
+          "PkgName": "demo-log",
+          "InstalledVersion": "0.9",
+          "FixedVersion": "1.0",
+          "Severity": "LOW",
+          "Title": "Fictional information leak"
+        }
+      ]
+    }
+  ]
+}
