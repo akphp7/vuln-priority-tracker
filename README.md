@@ -27,7 +27,7 @@ VulnTracker reads container scan reports, ranks every finding by real-world risk
 13. [Limitations](#13-limitations)
 14. [Roadmap](#14-roadmap)
 15. [Further documentation](#15-further-documentation)
-16. [Credits and licence](#16-credits-and-licence)
+16. [Licence](#16-licence)
 
 ---
 
@@ -251,8 +251,6 @@ The 6 tests cover: priority rules; close and reopen on rescan; failed or missing
 | [docs/2_RUNBOOK.md](docs/2_RUNBOOK.md) | How a team would use the output each cycle |
 | [docs/3_HANDS_ON_LAB.md](docs/3_HANDS_ON_LAB.md) | Step-by-step experiments with expected results |
 
-## 16. Credits and licence
-
-Design ideas were studied from [evwalt/vuln-triage-lab](https://github.com/evwalt/vuln-triage-lab). The code here is written separately and is much smaller. Built with AI assistance.
+## 16. Licence
 
 Released under the [MIT Licence](LICENSE).
