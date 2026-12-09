@@ -132,7 +132,7 @@ What to notice:
 | `test-box` has owner `Unassigned` | It is not in the inventory; it is treated as exposed until someone confirms otherwise |
 | Log4Shell on `web-api` is gone | `web-api` was scanned successfully and the CVE was absent, so it is marked fixed |
 
-Try these experiments (full steps in [docs/5_HANDS_ON_LAB.md](docs/5_HANDS_ON_LAB.md)):
+Try these experiments (full steps in [docs/3_HANDS_ON_LAB.md](docs/3_HANDS_ON_LAB.md)):
 
 - **Accept a risk** and watch overdue drop from 4 to 3.
 - **Break a report** (`Set-Content test3\web-api.json "oops"`) and see `web-api` become `failed` with nothing closed.
@@ -248,8 +248,8 @@ The 6 tests cover: priority rules; close and reopen on rescan; failed or missing
 | Document | For |
 |---|---|
 | [docs/1_CONCEPTS.md](docs/1_CONCEPTS.md) | Vulnerability management terms in plain language |
-| [docs/3_RUNBOOK.md](docs/3_RUNBOOK.md) | How a team would use the output each cycle |
-| [docs/5_HANDS_ON_LAB.md](docs/5_HANDS_ON_LAB.md) | Step-by-step experiments with expected results |
+| [docs/2_RUNBOOK.md](docs/2_RUNBOOK.md) | How a team would use the output each cycle |
+| [docs/3_HANDS_ON_LAB.md](docs/3_HANDS_ON_LAB.md) | Step-by-step experiments with expected results |
 
 ## 16. Credits and licence
 
