@@ -8,8 +8,8 @@ import streamlit as st
 from vulnwatch import store
 
 DB = Path(__file__).parent / "vulnwatch.db"
-st.set_page_config(page_title="VulnWatch", layout="wide")
-st.title("VulnWatch dashboard")
+st.set_page_config(page_title="VulnTracker", layout="wide")
+st.title("VulnTracker dashboard")
 if not DB.exists():
     st.warning("No database yet. Run: python -m vulnwatch demo")
     st.stop()
