@@ -248,9 +248,7 @@ The 6 tests cover: priority rules; close and reopen on rescan; failed or missing
 | Document | For |
 |---|---|
 | [docs/1_CONCEPTS.md](docs/1_CONCEPTS.md) | Vulnerability management terms in plain language |
-| [docs/2_CODE_WALKTHROUGH.md](docs/2_CODE_WALKTHROUGH.md) | Reading the code, file by file |
 | [docs/3_RUNBOOK.md](docs/3_RUNBOOK.md) | How a team would use the output each cycle |
-| [docs/4_INTERVIEW_QA.md](docs/4_INTERVIEW_QA.md) | Questions and answers about the project |
 | [docs/5_HANDS_ON_LAB.md](docs/5_HANDS_ON_LAB.md) | Step-by-step experiments with expected results |
 
 ## 16. Credits and licence

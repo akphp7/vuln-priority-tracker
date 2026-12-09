@@ -2,5 +2,10 @@ __pycache__/
 *.db
 .venv/
 
+# experiments
 test3/
 real/
+scans/
+
+# private study notes (not for GitHub)
+private/
